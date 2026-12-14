@@ -1,53 +1,57 @@
-<h1 align="center">Hi, I'm Arya 👋</h1>
-<h3 align="center">Freelance AI/ML Engineer — turning ideas into intelligent applications</h3>
+<div align="center">
 
-<p align="center">
-I build with Machine Learning, LLMs, and automation to ship practical, production-ready AI systems.
-</p>
+<picture><source media="(max-width: 700px)" srcset="./assets/m/header.svg" /><img src="./assets/header.svg" width="100%" alt="Arya R — freelance AI/ML engineer based in Cochin, India. Turning ideas into intelligent applications. Available for freelance work" /></picture>
 
----
+<br /><br />
 
-### 🔭 What I work on
-- 🤖 LLM-powered applications & chatbots (RAG, custom content Q&A)
-- 👁️ Computer Vision — defect/anomaly detection using CNNs
-- 🎧 Audio & signal classification (MFCC + classical ML)
-- 🛡️ AI safety / guard-rail tooling
-- ⚙️ Automation pipelines that connect ML models to real workflows
+<picture><source media="(max-width: 700px)" srcset="./assets/m/focus.svg" /><img src="./assets/focus.svg" width="100%" alt="What I work on: LLM apps, computer vision, audio ML, AI safety and automation" /></picture>
 
-### 🧰 Tech Stack
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat)
-![OpenAI](https://img.shields.io/badge/-OpenAI%20API-412991?style=flat&logo=openai&logoColor=white)
-![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-![HTML/CSS/JS](https://img.shields.io/badge/-Web-E34F26?style=flat&logo=html5&logoColor=white)
+<br /><br />
 
-### 🚀 Featured Projects
+<picture><source media="(max-width: 700px)" srcset="./assets/m/divider.svg" /><img src="./assets/divider.svg" width="100%" alt="" /></picture>
 
-**[Custom Content-Based Chatbot](https://github.com/Aryaremani/Custom-content-based-chatbot)**
-A chatbot that answers questions grounded in custom/private content rather than general knowledge — built for domain-specific Q&A use cases.
+<br /><br />
 
-**[Automated Visual Inspection using CNN](https://github.com/Aryaremani/Automated-Visual-Inspection-using-CNN)**
-Deep learning pipeline that automates visual quality inspection, detecting defects using a Convolutional Neural Network — built for real-world manufacturing/QA scenarios.
+<picture><source media="(max-width: 700px)" srcset="./assets/m/stats.svg" /><img src="./assets/stats.svg" width="100%" alt="GitHub stats: repositories, commits, contributions in the last year, and repositories by main language" /></picture>
 
-**[Audio Classification with MFCC + SVM](https://github.com/Aryaremani/audio-classification-mfcc-svm)**
-Classical ML pipeline extracting MFCC (Mel-Frequency Cepstral Coefficient) features from audio and classifying them with an SVM model.
+<br /><br />
 
-**[GuardAI](https://github.com/Aryaremani/guardai)**
-_(add a one-line description of what this project does — safety/guardrails tooling?)_
+<picture><source media="(max-width: 700px)" srcset="./assets/m/contrib.svg" /><img src="./assets/contrib.svg" width="100%" alt="Contribution calendar for the last year" /></picture>
 
-> 💡 Add a short "Results" line to each (accuracy %, dataset size, latency, etc.) — numbers make projects far more credible to recruiters and clients.
+<br /><br />
 
-### 📈 GitHub Stats
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Aryaremani&show_icons=true&theme=default" alt="GitHub Stats" />
-</p>
+<picture><source media="(max-width: 700px)" srcset="./assets/m/divider.svg" /><img src="./assets/divider.svg" width="100%" alt="" /></picture>
 
-### 🌐 Let's connect
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arya-remani)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:aryaramani94@gmail.com)
+<br /><br />
 
----
-<p align="center"><i>Open to freelance AI/ML projects — feel free to reach out.</i></p>
+<picture><source media="(max-width: 700px)" srcset="./assets/m/stack.svg" /><img src="./assets/stack.svg" width="100%" alt="Tech stack — ML: Python, PyTorch, TensorFlow, scikit-learn, OpenCV. LLM: LangChain, LangGraph, Ollama, OpenAI API, Claude API. Data: PySpark, Spark SQL, MLlib, Jupyter. Apps: Streamlit, FastAPI, Vercel" /></picture>
+
+<br /><br />
+
+<picture><source media="(max-width: 700px)" srcset="./assets/m/divider.svg" /><img src="./assets/divider.svg" width="100%" alt="" /></picture>
+
+<br /><br />
+
+<a href="https://github.com/Aryaremani/agentic-governance-sim"><picture><source media="(max-width: 700px)" srcset="./assets/m/p-agents.svg" /><img src="./assets/p-agents.svg" alt="Agentic Governance Sim — multi-agent LLM simulation: agents share a depleting resource, testing how cooperation holds when enforcement is withdrawn. LangGraph, Ollama, Python" /></picture></a>
+<a href="https://github.com/Aryaremani/Automated-Visual-Inspection-using-CNN"><picture><source media="(max-width: 700px)" srcset="./assets/m/p-vision.svg" /><img src="./assets/p-vision.svg" alt="Automated Visual Inspection — classifies bottles as good or defective with ResNet18, with Grad-CAM heatmaps and a Streamlit app. PyTorch, ResNet18, Grad-CAM" /></picture></a>
+
+<a href="https://github.com/Aryaremani/big-data-taxi-analytics-pyspark"><picture><source media="(max-width: 700px)" srcset="./assets/m/p-taxi.svg" /><img src="./assets/p-taxi.svg" alt="NYC Taxi Analytics — end-to-end Spark pipeline over 2.96M taxi trips, from ingestion and SQL to fare prediction. PySpark, Spark SQL, MLlib" /></picture></a>
+<a href="https://github.com/Aryaremani/audio-classification-mfcc-svm"><picture><source media="(max-width: 700px)" srcset="./assets/m/p-audio.svg" /><img src="./assets/p-audio.svg" alt="AudioGuard — sorts audio into speech, music and noise using hand-crafted MFCC features and classical ML. Librosa, scikit-learn, Streamlit" /></picture></a>
+
+<a href="https://github.com/Aryaremani/guardai"><picture><source media="(max-width: 700px)" srcset="./assets/m/p-guard.svg" /><img src="./assets/p-guard.svg" alt="GuardAI — real-time content moderation powered by Claude, served by a serverless function on Vercel. Claude API, Vercel, JavaScript" /></picture></a>
+<a href="https://github.com/Aryaremani/Custom-content-based-chatbot"><picture><source media="(max-width: 700px)" srcset="./assets/m/p-chatbot.svg" /><img src="./assets/p-chatbot.svg" alt="AskWithMe Chatbot — a context-restricted chatbot that answers from your own content instead of general knowledge. OpenAI API, Streamlit, Python" /></picture></a>
+
+<br /><br />
+
+<picture><source media="(max-width: 700px)" srcset="./assets/m/divider.svg" /><img src="./assets/divider.svg" width="100%" alt="" /></picture>
+
+<br /><br />
+
+<a href="mailto:aryaramani94@gmail.com"><picture><source media="(max-width: 700px)" srcset="./assets/m/c-email.svg" /><img src="./assets/c-email.svg" alt="Email: aryaramani94@gmail.com" /></picture></a>
+<a href="https://www.linkedin.com/in/arya-remani"><picture><source media="(max-width: 700px)" srcset="./assets/m/c-linkedin.svg" /><img src="./assets/c-linkedin.svg" alt="LinkedIn: linkedin.com/in/arya-remani" /></picture></a>
+
+<br /><br />
+
+<picture><source media="(max-width: 700px)" srcset="./assets/m/footer.svg" /><img src="./assets/footer.svg" width="100%" alt="Open to freelance AI/ML projects — thanks for visiting" /></picture>
+
+</div>

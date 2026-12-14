@@ -1,0 +1,29 @@
+name: Update profile stats
+
+on:
+  schedule:
+    - cron: "17 2 * * *" # once a day
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild stats and contribution graphics
+        env:
+          # The contribution card refreshes with the built-in token. The stats card
+          # counts private repositories too, so it only refreshes when a STATS_TOKEN
+          # secret (a personal access token with "repo" scope) is added.
+          GH_TOKEN: ${{ secrets.STATS_TOKEN || github.token }}
+        run: python3 scripts/build_stats.py
+      - name: Commit if anything changed
+        run: |
+          if git diff --quiet -- assets; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update profile stats"
+          git push
